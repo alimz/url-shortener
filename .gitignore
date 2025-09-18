@@ -1,8 +1,34 @@
-.env
+# Python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 *.db
+*.sqlite3
+
+# Env files
+.env
+*.env
+
+# Pytest
 .pytest_cache/
-.pgdata/
+.coverage
+htmlcov/
+
+# VSCode / IDEs
+.vscode/
+.idea/
+*.swp
+
+# Docker / Postgres / Redis volumes
+pgdata/
+redisdata/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Build / dist
+build/
+dist/
+*.egg-info/
